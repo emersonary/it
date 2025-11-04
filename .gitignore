@@ -1,0 +1,36 @@
+# Delphi build artifacts
+*.dcu
+*.dcp
+*.dcpil
+*.dsk
+*.local
+*.identcache
+*.stat
+*.exe
+*.dll
+*.bpl
+*.bpi
+*.lib
+*.obj
+*.map
+*.dSYM/
+*.tds
+
+# DCU/Output folders created by IDE
+Win32/
+Win64/
+OSX64/
+OSXARM64/
+Android/
+iOSDevice64/
+__history/
+__recovery/
+
+# IDE backups
+*.~*
+
+# Test outputs
+TestResults/
+
+Util/ucAWSGlacier.pas
+Util/ucSlackAPI.pas

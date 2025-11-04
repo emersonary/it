@@ -1,0 +1,15 @@
+* text=auto eol=crlf
+
+*.pas   text
+*.dpr   text
+*.dproj text
+*.dpk   text
+*.dpk?  text
+*.dof   text
+*.dfm   text
+*.fmx   text
+*.inc   text
+*.rc    text
+*.res   -text  
+
+*.dproj merge=union
